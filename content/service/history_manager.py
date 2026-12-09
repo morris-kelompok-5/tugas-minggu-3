@@ -2,7 +2,11 @@ import math
 import time
 
 from content.util.math_location import path_length
+<<<<<<< HEAD
 from content.config.paths import Paths
+=======
+from content.util.paths import Paths
+>>>>>>> upstream/main
 
 DAYS = ["Senin", "Selasa", "Rabu", "Kamis", "Jumat", "Sabtu", "Minggu"]
 MONTHS = ["Jan", "Feb", "Mar", "Apr", "Mei", "Jun",
@@ -41,13 +45,21 @@ class HistoryManager:
         return clean
 
     @staticmethod
+<<<<<<< HEAD
     def add(started_at, ended_at, paused_s, segments, distance_m=None, calories=None):
+=======
+    def add(started_at, ended_at, paused_s, segments):
+>>>>>>> upstream/main
         clean = HistoryManager._clean_segments(segments)
 
         if sum(len(seg) for seg in clean) < 2:
             return None
 
+<<<<<<< HEAD
         distance = path_length(clean) if distance_m is None else float(distance_m)
+=======
+        distance = path_length(clean)
+>>>>>>> upstream/main
 
         start = clean[0][0]
         end = clean[-1][-1]
@@ -81,7 +93,10 @@ class HistoryManager:
             "elapsed_s": elapsed,
             "duration_s": active,
             "distance_m": round(distance, 1),
+<<<<<<< HEAD
             "calories": round(float(calories), 1) if calories is not None else None,
+=======
+>>>>>>> upstream/main
             "start": {"lat": start[0], "lon": start[1]},
             "destination": {"lat": end[0], "lon": end[1]},
             "segments": clean,

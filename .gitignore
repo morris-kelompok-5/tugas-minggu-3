@@ -1,9 +1,15 @@
 .venv/
 __pycache__/
 *.pyc
+<<<<<<< HEAD
 build/
 data/track.jsonl
 data/crash.log
 data/weather_cache.json
 platform-tools/
 bin/
+=======
+.buildozer/
+bin/
+.vscode/
+>>>>>>> upstream/main

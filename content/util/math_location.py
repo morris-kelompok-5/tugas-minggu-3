@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 import math
 
 EARTH_R = 6_371_000.0
@@ -19,6 +20,13 @@ MET_TABLE = (
     (14.5, 13.5),
 )
 MET_MAX = 15.0
+=======
+
+
+import math
+
+METERS_PER_DEGREE = 111320.0
+>>>>>>> upstream/main
 
 
 def distance_m(lat1, lon1, lat2, lon2):
@@ -36,6 +44,7 @@ def path_length(segments):
 
 
 def is_valid_coord(lat, lon):
+<<<<<<< HEAD
     return -90 <= lat <= 90 and -180 <= lon <= 180
 
 
@@ -103,3 +112,6 @@ def movement_meters_calories(lat1, lon1, lat2, lon2, seconds, weight_kg):
     if speed_kmh > MAX_SPEED_KMH:
         return 0.0, 0.0
     return distance, calories
+=======
+    return -90 <= lat <= 90 and -180 <= lon <= 180
+>>>>>>> upstream/main

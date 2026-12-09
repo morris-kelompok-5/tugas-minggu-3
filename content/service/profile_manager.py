@@ -1,7 +1,11 @@
 import os
 from datetime import date, datetime
 
+<<<<<<< HEAD
 from content.config.paths import Paths
+=======
+from content.util.paths import Paths
+>>>>>>> upstream/main
 
 
 class Profiles:
@@ -24,6 +28,7 @@ class Profiles:
 
     @classmethod
     def Exists(cls):
+<<<<<<< HEAD
         if not os.path.exists(Paths.database(cls.FILE)):
             return False
         data = cls.Read()
@@ -40,6 +45,9 @@ class Profiles:
             and berat > 0
             and tinggi > 0
         )
+=======
+        return os.path.exists(Paths.database(cls.FILE))
+>>>>>>> upstream/main
 
     @classmethod
     def Read(cls):
@@ -119,6 +127,11 @@ class Profiles:
 
     @classmethod
     def CreateData(cls, nama="", tanggal_lahir="", berat_badan=0, tinggi_badan=0):
+<<<<<<< HEAD
+=======
+        if Paths.read_json(cls.FILE):
+            return cls.Read()
+>>>>>>> upstream/main
         kosong = not (nama or tanggal_lahir or berat_badan or tinggi_badan)
 
         return cls.Update(
